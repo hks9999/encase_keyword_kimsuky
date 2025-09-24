@@ -1,0 +1,4 @@
+FromBase64String(
+Invoke-Expression
+-executionpolicy
+remotesigned
